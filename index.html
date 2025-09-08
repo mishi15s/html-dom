@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">Welcome to DOM</h1>
+    <p>hello</p>
+    <p>how are you</p>
+    <script>
+let div=document.createElement("div") ;
+div.id="mypara1";
+div.className="divv";
+div.innerHTML="Congrats !!!... A new div has been created";
+document.body.append(div);
+let funny=document.querySelector("#mypara1");
+funny.style.color="teal";
+funny.style.fontSize="20px";
+funny.style.backgroundColor="blanchedalmond";
+let h=document.querySelector("#heading");
+h.style.color="yellow"
+h.style.backgroundColor="teal";
+    </script>
+</body>
+</html> 
